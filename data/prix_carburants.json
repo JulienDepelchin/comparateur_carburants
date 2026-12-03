@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T00:31:35Z",
+  "updated_at": "2026-12-03T05:42:57Z",
   "sources": {
     "france": "API officielle prix carburants France, moyenne des stations du 59 et du 62 mises à jour au cours des trois derniers jours",
     "belgique": "Carbu Belgique, médiane des prix observés dans les localités du Hainaut et de Flandre occidentale"
@@ -23,17 +23,17 @@
   "belgique_data_status": "live",
   "prices": {
     "gazole": {
-      "france": 2.013,
-      "belgique": 2.069,
-      "france_sample_size": 324,
+      "france": 2.01,
+      "belgique": 2.029,
+      "france_sample_size": 361,
       "belgique_sample_size": 123,
-      "belgique_min": 1.999,
+      "belgique_min": 1.986,
       "belgique_min_province": "Hainaut"
     },
     "sp95": {
       "france": 1.876,
       "belgique": 1.619,
-      "france_sample_size": 278,
+      "france_sample_size": 303,
       "france_source": "E10",
       "belgique_source": "E10",
       "belgique_sample_size": 123,
@@ -43,8 +43,8 @@
   },
   "calculs": {
     "gazole": {
-      "ecart_prix": -0.056,
-      "economie_plein_40l": -2.24,
+      "ecart_prix": -0.019,
+      "economie_plein_40l": -0.76,
       "distance_max_aller_km": 0,
       "distance_max_ar_km": 0
     },
