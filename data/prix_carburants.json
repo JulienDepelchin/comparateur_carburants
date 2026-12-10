@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T19:30:53Z",
+  "updated_at": "2026-12-10T21:28:34Z",
   "sources": {
     "france": "API officielle prix carburants France, moyenne des stations du 59 et du 62 mises à jour au cours des trois derniers jours",
     "belgique": "Carbu Belgique, médiane des prix observés dans les localités du Hainaut et de Flandre occidentale"
@@ -23,36 +23,36 @@
   "belgique_data_status": "live",
   "prices": {
     "gazole": {
-      "france": 1.992,
-      "belgique": 1.969,
-      "france_sample_size": 352,
+      "france": 1.979,
+      "belgique": 1.966,
+      "france_sample_size": 356,
       "belgique_sample_size": 123,
       "belgique_min": 1.924,
       "belgique_min_province": "Hainaut"
     },
     "sp95": {
-      "france": 1.883,
-      "belgique": 1.659,
-      "france_sample_size": 295,
+      "france": 1.88,
+      "belgique": 1.633,
+      "france_sample_size": 310,
       "france_source": "E10",
       "belgique_source": "E10",
       "belgique_sample_size": 123,
-      "belgique_min": 1.605,
+      "belgique_min": 1.599,
       "belgique_min_province": "Hainaut"
     }
   },
   "calculs": {
     "gazole": {
-      "ecart_prix": 0.023,
-      "economie_plein_40l": 0.92,
-      "distance_max_aller_km": 3.8,
-      "distance_max_ar_km": 7.7
+      "ecart_prix": 0.013,
+      "economie_plein_40l": 0.52,
+      "distance_max_aller_km": 2.2,
+      "distance_max_ar_km": 4.4
     },
     "sp95": {
-      "ecart_prix": 0.224,
-      "economie_plein_40l": 8.96,
-      "distance_max_aller_km": 39.7,
-      "distance_max_ar_km": 79.3
+      "ecart_prix": 0.247,
+      "economie_plein_40l": 9.88,
+      "distance_max_aller_km": 43.8,
+      "distance_max_ar_km": 87.6
     }
   }
 }
